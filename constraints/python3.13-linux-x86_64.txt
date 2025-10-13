@@ -92,7 +92,7 @@ execnet==2.1.1
     # via pytest-xdist
 fastapi==0.116.1
     # via clean-interfaces (pyproject.toml)
-filelock==3.19.1
+filelock==3.20.0
     # via
     #   cachecontrol
     #   pdm
